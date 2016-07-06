@@ -40,7 +40,7 @@ The following are the requirements for running MARA. The domain SSL scanning com
     apt-get install -y python3
 
 
-MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **requirements.sh** script with sudo privilege and it will install them. 
+MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. 
 
 After meeting all the requirements. If you run **./mara.sh** --help you should see the MARA help menu as shown below.
 
