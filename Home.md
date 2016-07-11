@@ -1,7 +1,7 @@
 #MARA Framework wiki
 
 ##Introduction
-**MARA** is a **M**obile **A**pplication **R**everse engineering and **A**nalysis Framework. It is a toolkit that puts together commonly used mobile application reverse engineering tools, in order to make the task or reverse engineering and analysis easier and friendly to mobile application developers and security professionals. 
+**MARA** is a **M**obile **A**pplication **R**everse engineering and **A**nalysis Framework. It is a toolkit that puts together commonly used mobile application reverse engineering tools, in order to make the task of reverse engineering and analysis easier and friendlier to mobile application developers and security professionals. 
 
 
 ##Features supported
