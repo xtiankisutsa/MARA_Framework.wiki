@@ -3,7 +3,6 @@
 ##Introduction
 **MARA** is a **M**obile **A**pplication **R**everse engineering and **A**nalysis Framework. It is a tool that puts together commonly used mobile application reverse engineering and analysis tools, to assist in testing mobile applications against the OWASP mobile security threats. Its objective is to make this task easier and friendlier to mobile application developers and security professionals. 
 
-
 ##Features supported
 ###APK Reverse Engineering
 * Disassembling Dalvik bytecode to smali bytecode via [baksmali](https://bitbucket.org/JesusFreke/smali/downloads) and [apktool](https://ibotpeaches.github.io/Apktool/install/)
@@ -73,6 +72,16 @@ The following are the requirements for running MARA. The domain SSL scanning com
 #### Smalisca
     sudo pip install configparser
     sudo pip install smalisca
+
+### APKiD
+   cd tools/yara-python/
+   sudo python setup.py install
+   sudo pip install apkid
+   cd ../../
+
+### Increase maximum java heap size for Jadx
+  export JAVA_OPTS="-Xmx4G"
+  source ~/.bashrc
 
 MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. 
 
