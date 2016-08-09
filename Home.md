@@ -73,7 +73,15 @@ The following are the requirements for running MARA. The domain SSL scanning com
     sudo pip install configparser
     sudo pip install smalisca
 
-MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. 
+###Downloading MARA
+git clone --recursive https://github.com/xtiankisutsa/MARA_Framework
+
+###Updating MARA
+cd MARA_Framework
+git pull https://github.com/xtiankisutsa/MARA_Framework
+./setup.sh
+
+MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. You will also need to re-run this script when you update MARA. 
 
 After meeting all the requirements. If you run **./mara.sh** --help you should see the MARA help menu as shown below.
 
