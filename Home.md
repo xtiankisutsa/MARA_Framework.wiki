@@ -38,9 +38,11 @@
 
 ##Installing MARA on Linux/Nethunter
 The following are the requirements for running MARA. The domain SSL scanning component requires an active internet connection. MARA works with Open JDK or Oracle JDK. We recommend version 7 and above when using either of them. 
-
 #### Java JDK
     sudo apt-get -y install openjdk-7-jdk 
+
+#### Git
+    sudo apt-get -y install git
 
 #### Tree
     sudo apt-get -y install tree
