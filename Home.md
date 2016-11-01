@@ -83,7 +83,7 @@ The following are the requirements for running MARA. The domain SSL scanning com
 * git pull https://github.com/xtiankisutsa/MARA_Framework
 * ./setup.sh
 
-MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. You will also need to re-run this script to update MARA whenever you pull it from the repo. To watch the MARA install guide video click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
+MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. You will also need to re-run this script to update MARA whenever you pull it from the repo. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
 
 After meeting all the requirements. If you run **./mara.sh** --help you should see the MARA help menu as shown below. 
 
