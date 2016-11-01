@@ -87,6 +87,8 @@ MARA ships with a script that assists in downloading and installing the dependen
 
 After meeting all the requirements. If you run **./mara.sh** --help you should see the MARA help menu as shown below.
 
+[![video](https://www.youtube.com/embed/Nb7gVTWg0QA)](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
+
 ![](https://raw.githubusercontent.com/xtiankisutsa/MARA_Framework/master/documentation/help.png)
 
 All the analysis data and file conversions are stored in the data folder i.e. **/MARA_Framework/data/file_name**. MARA also keeps a compressed copy of the analysis in the data folder i.e **/MARA_Framework/data/file_name.zip**. All the tools included in the Framework can be used standalone, they are all available in the tools folder i.e. **/MARA_Framework/tools**.
