@@ -47,10 +47,10 @@ The following are the requirements for running MARA. The domain SSL scanning com
 #### Tree
     sudo apt-get -y install tree
 
-#### Install 32bit libs
+#### Install libs
     sudo dpkg --add-architecture i386
     sudo apt-get update
-    sudo apt-get -y install libgtk2.0-0:i386 libxxf86vm1:i386 libsm6:i386 lib32stdc++6
+    sudo apt-get -y install libgtk2.0-0:i386 libxxf86vm1:i386 libsm6:i386 lib32stdc++6 lib32z1
 
 #### Figlet
     sudo apt-get -y install figlet
