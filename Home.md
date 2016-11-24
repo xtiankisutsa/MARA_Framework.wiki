@@ -121,7 +121,7 @@ These are the people who have assisted in ensuring the success of this tool's ca
 
 ##Contributors
 * Charles - [@icrackthecode](https://twitter.com/icrackthecode) - [https://github.com/icrackthecode]
-* Ruby -  [@___doobie___](https://twitter.com/___doobie___)
+* Ruby - [@___doobie___](https://twitter.com/___doobie___)
 
 ##Disclaimer
 MARA Framework is intended to be used for ethical hacking and educational purposes. Ensure consent is provided to allow reverse engineering of the various mobile applications as well as the scanning and interaction with the identified domains/IP addresses. 
