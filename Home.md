@@ -116,8 +116,8 @@ These are the people who have assisted in ensuring the success of this tool's ca
 * Chrispus - [@iamckn](https://twitter.com/iamckn) -[https://www.ckn.io](https://www.ckn.io) (co-developer)
 * Ajin - [@ajinabraham](https://twitter.com/ajinabraham) - [Mobile Security Framework - MobSF](https://github.com/ajinabraham/Mobile-Security-Framework-MobSF)
 * Munir - [@muntopia](https://twitter.com/muntopia) - http://munir.skilledsoft.com/
-* Gabby - [@_V1VI](https://twitter.com/_V1VI)- https://thevivi.net
-* AfricaHackOn Team - @AfricaHackon - http://africahackon.com
+* Gabby - [@_V1VI](https://twitter.com/_V1VI) - https://thevivi.net
+* AfricaHackOn Team - [@AfricaHackon](https://twitter.com/AfricaHackon) - http://africahackon.com
 
 ##Contributors
 * Charles - [@icrackthecode](https://twitter.com/icrackthecode) - [https://github.com/icrackthecode]
