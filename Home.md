@@ -42,45 +42,7 @@
 * git clone --recursive https://github.com/xtiankisutsa/MARA_Framework
 
 ###Installing dependencies
-The following are the requirements for running MARA. The domain SSL scanning component requires an active internet connection. MARA works with Open JDK or Oracle JDK. We recommend version 7 and above when using either of them. 
-#### Java JDK
-    sudo apt-get -y install openjdk-7-jdk 
-
-#### Git
-    sudo apt-get -y install git
-
-#### Tree
-    sudo apt-get -y install tree
-
-#### Install libs
-    sudo dpkg --add-architecture i386
-    sudo apt-get update
-    sudo apt-get -y install libgtk2.0-0:i386 libxxf86vm1:i386 libsm6:i386 lib32stdc++6 lib32z1
-
-#### Figlet
-    sudo apt-get -y install figlet
-    sudo cp tools/figlet/doom.flf /usr/share/figlet
-
-#### Unirest
-    sudo pip install unirest
-
-#### AHA - Ansi HTML Adapter
-    sudo apt-get -y install aha
-
-#### Python3
-    sudo apt-get -y install python3
-
-#### Androwarn dependencies
-    sudo apt-get -y install python python-jinja2 git
-
-#### Smali graph generation dependency
-    sudo pip install pydot
-
-#### Smalisca
-    sudo pip install configparser
-    sudo pip install smalisca
-
-MARA ships with a script that assists in downloading and installing the dependencies above. Simply run the **setup.sh** script with sudo privilege and it will install them. You will also need to re-run this script to update MARA whenever you pull it from the repo. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
+MARA ships with a script that assists in downloading and installing the dependencies for each of the tools and components it ships with. Simply run the **setup.sh** script with sudo privilege and it will install them. You will also need to re-run this script to update MARA whenever you pull it from the repo. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
 
 ###Updating MARA
 * cd MARA_Framework
@@ -94,7 +56,9 @@ After meeting all the requirements. If you run **./mara.sh** --help you should s
 All the analysis data and file conversions are stored in the data folder i.e. **/MARA_Framework/data/file_name**. MARA also keeps a compressed copy of the analysis in the data folder i.e **/MARA_Framework/data/file_name.zip**. All the tools included in the Framework can be used standalone, they are all available in the tools folder i.e. **/MARA_Framework/tools**.
 
 ###SSL Scanner
-MARA ships with a SSL scanner script that makes use of pyssltest and testssl. The stand alone SSL scanner can be run using the command **./ssl_scanner.sh** and follow the instructions displayed. The findings from the scan are dumped in the domain scans folder i.e. **/MARA_Framework/data/domain_scans/<domain_name>**. Please note that pyssltest scanner is intended to be used for scanning domains with SSL enabled. Do not scan IP addresses. 
+MARA ships with a SSL scanner script that makes use of pyssltest and testssl. The domain SSL scanning component requires an active internet connection. The standalone SSL scanner can be run using the command **./ssl_scanner.sh** and follow the instructions displayed. 
+
+The findings from the scan are dumped in the domain scans folder i.e. **/MARA_Framework/data/domain_scans/<domain_name>**. Please note that pyssltest scanner is intended to be used for scanning domains with SSL enabled. Do not scan IP addresses. 
 
 While analyzing APK files, MARA provides the option of scanning domains found in the apk using the above mentioned tools. This scan runs in the background and can be skipped. In the event the scan is performed, the user is required to tail the two log files i.e **pyssltest.log** and **testssl.log** in **/MARA_Framework/data/apk_name/analysis/static/ssl_scan/log/**
 
