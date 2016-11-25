@@ -106,9 +106,9 @@ The graph generation runs in the background and you can check its completion by 
 ###Progress monitoring
 * The analysis data dumped by mara will be located at **data/app_name** folder. 
 * You can monitor the smali CFG generation by running
-tail -f data/app_name/smali/apktool_cfg.log and tail -f data/app_name/smali/baksmali_cfg.log  
+**tail -f data/app_name/smali/apktool_cfg.log** and **tail -f data/app_name/smali/baksmali_cfg.log**  
 * You can monitor the domain ssl scan by running
-tail -f data/app_name/analysis/dynamic/ssl_scan/logs/pyssltest.log and tail -f data/app_name/analysis/dynamic/ssl_scan/logs/testssl.log
+**tail -f data/app_name/analysis/dynamic/ssl_scan/logs/pyssltest.log** and **tail -f data/app_name/analysis/dynamic/ssl_scan/logs/testssl.log**
 
 ##To do list
 MARA is still in the very early stages of development. We intend to work on the following features: 
