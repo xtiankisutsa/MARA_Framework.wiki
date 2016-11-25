@@ -42,7 +42,7 @@
 * git clone --recursive https://github.com/xtiankisutsa/MARA_Framework
 
 ###Installing dependencies
-MARA ships with a script that assists in downloading and installing the dependencies for each of the tools and components it ships with. Simply run the **setup.sh** script with sudo privilege and it will install them. You will also need to re-run this script to update MARA whenever you pull it from the repo. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
+MARA ships with a script that assists in downloading and installing the dependencies for each of the tools and components it ships with. Simply run the **setup.sh** script with sudo privileges and it will install them. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
 
 ###Updating MARA
 * cd MARA_Framework
