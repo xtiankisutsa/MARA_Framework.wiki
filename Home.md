@@ -8,6 +8,7 @@
 * Disassembling Dalvik bytecode to smali bytecode via [baksmali](https://bitbucket.org/JesusFreke/smali/downloads) and [apktool](https://ibotpeaches.github.io/Apktool/install/)
 * Disassembling Dalvik bytecode to java bytecode via [enjarify](https://github.com/google/enjarify)
 * Decompiling APK to Java source code via [jadx](https://github.com/skylot/jadx) 
+* APK Deobfuscation via [apk-deguard.com] (http://www.apk-deguard.com/)
 
 ###APK Analsyis
 * Parsing smali files for analysis via [smalisca](https://github.com/dorneanu/smalisca) 
@@ -62,6 +63,8 @@ MARA ships with a SSL scanner script that makes use of pyssltest and testssl. Th
 
 The findings from the scan are dumped in the domain scans folder i.e. **/MARA_Framework/data/domain_scans/<domain_name>**. Please note that pyssltest scanner is intended to be used for scanning domains with SSL enabled. Do not scan IP addresses. 
 
+MARA facilitates the deobfuscation of APK files via [apk-deguard.com] (http://www.apk-deguard.com/). Its only files that are less that 16MB that can be deobfucated. This is due to the restrictions on the mentioned site. 
+
 While analyzing APK files, MARA provides the option of scanning domains found in the apk using the above mentioned tools. This scan runs in the background and can be skipped. In the event the scan is performed, the user is required to tail the two log files i.e **pyssltest.log** and **testssl.log** in **/MARA_Framework/data/apk_name/analysis/static/ssl_scan/log/**
 
 ###Smali control flow graphs
@@ -70,7 +73,8 @@ MARA is capable of generating control flow graphs from smali code. This is achie
 The graph generation runs in the background and you can check its completion by tailing the log files **apktool_cfg.log** and **baksmali_cfg.log** in the location mentioned above. 
 
 ###Progress monitoring
-* The analysis data dumped by mara will be located at **data/app_name** folder. 
+* The analysis data dumped by MARA will be located at **data/app_name** folder. 
+* You can monitor the APK deobfuscation process by tailing **data/kcb.apk/source/deobfuscated/deobf.log**
 * You can monitor the smali CFG generation by tailing these two files i.e. **data/app_name/smali/apktool_cfg.log** and **data/app_name/smali/baksmali_cfg.log**  
 * You can monitor the domain ssl scan by tailing these two log files **data/app_name/analysis/dynamic/ssl_scan/logs/pyssltest.log** and **data/app_name/analysis/dynamic/ssl_scan/logs/testssl.log**
 
