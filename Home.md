@@ -8,6 +8,8 @@
 * Disassembling Dalvik bytecode to smali bytecode via [baksmali](https://bitbucket.org/JesusFreke/smali/downloads) and [apktool](https://ibotpeaches.github.io/Apktool/install/)
 * Disassembling Dalvik bytecode to java bytecode via [enjarify](https://github.com/google/enjarify)
 * Decompiling APK to Java source code via [jadx](https://github.com/skylot/jadx) 
+
+###APK Deobfuscation
 * APK Deobfuscation via [apk-deguard.com] (http://www.apk-deguard.com/)
 
 ###APK Analsyis
