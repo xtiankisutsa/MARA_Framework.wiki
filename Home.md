@@ -12,7 +12,7 @@
 ###APK Deobfuscation
 * APK Deobfuscation via [apk-deguard.com] (http://www.apk-deguard.com/)
 
-###APK Analsyis
+###APK Analysis
 * Parsing smali files for analysis via [smalisca](https://github.com/dorneanu/smalisca) 
 * Dump apk assets,libraries and resources
 * Extracting certificate data via [openssl](https://github.com/openssl/openssl)
