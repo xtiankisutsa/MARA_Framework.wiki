@@ -57,14 +57,14 @@ After meeting all the requirements. If you run **./mara.sh** --help you should s
 
 [![video](https://raw.githubusercontent.com/xtiankisutsa/MARA_Framework/master/documentation/help.png)](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
 
-All the analysis data and file conversions are stored in the data folder i.e. **/MARA_Framework/data/file_name**. MARA also keeps a compressed copy of the analysis in the data folder i.e **/MARA_Framework/data/file_name.zip**. All the tools included in the Framework can be used standalone, they are all available in the tools folder i.e. **/MARA_Framework/tools**.
+All the analysis data and file conversions are stored in the data folder i.e. **/MARA_Framework/data/file_name**. All the tools included in the Framework can be used standalone, they are all available in the tools folder i.e. **/MARA_Framework/tools**.
 
 ###SSL Scanner
 MARA ships with a SSL scanner script that makes use of pyssltest and testssl. The domain SSL scanning component requires an active internet connection. The standalone SSL scanner can be run using the command **./ssl_scanner.sh** and follow the instructions displayed. 
 
 The findings from the scan are dumped in the domain scans folder i.e. **/MARA_Framework/data/domain_scans/<domain_name>**. Please note that pyssltest scanner is intended to be used for scanning domains with SSL enabled. Do not scan IP addresses. 
 
-MARA facilitates the deobfuscation of APK files via [apk-deguard.com] (http://www.apk-deguard.com/). Its only files that are less that 16MB that can be deobfucated. This is due to the restrictions on the mentioned site. 
+MARA facilitates the deobfuscation of APK files via [apk-deguard.com] (http://www.apk-deguard.com/). Its only files that are less than 16MB that can be deobfucated. This is due to the restrictions on the mentioned site. 
 
 While analyzing APK files, MARA provides the option of scanning domains found in the apk using the above mentioned tools. This scan runs in the background and can be skipped. In the event the scan is performed, the user is required to tail the two log files i.e **pyssltest.log** and **testssl.log** in **/MARA_Framework/data/apk_name/analysis/static/ssl_scan/log/**
 
