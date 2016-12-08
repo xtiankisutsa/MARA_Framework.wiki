@@ -51,7 +51,7 @@
 MARA ships with a script that assists in downloading and installing the dependencies for each of the tools and components it ships with. Simply run the **setup.sh** script with sudo privileges and it will install them. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
 
 ###Updating MARA
-In order to make updating MARA easier, it now ships with an update script that once executed, will pull the most recent version from github and replace the files the ones stored locally. The script will not interfere with the data folder where the analysis data resides. Simple execute **./update.sh** and you are good to go. The update script will also run the new setup file that's been downloaded to ensure that the dependencies for the new tools are met. 
+In order to make updating MARA easier, it now ships with an update script that once executed, will pull the most recent version from github and replace the files the ones stored locally. The script will not interfere with the data folder where the analysis files reside. Simply execute **./update.sh** and you are good to go. The update script will also run the new setup file that's been downloaded to ensure that the dependencies for the new tools are met. 
 
 After meeting all the requirements. If you run **./mara.sh** --help you should see the MARA help menu as shown below. 
 
