@@ -37,6 +37,7 @@
 
 ###Domain Analysis
 * Domain SSL scan via [pyssltest](https://github.com/moheshmohan/pyssltest) and [testssl](https://github.com/drwetter/testssl.sh) 
+* Website fingerprinting via [whatweb](https://github.com/urbanadventurer/WhatWeb)
 
 ###Security Analysis
 * Source code static analysis based on [OWASP Top Mobile Top 10](https://www.owasp.org/index.php/Mobile_Top_10_2016-Top_10) and the [OWASP Mobile Apps Checklist](https://drive.google.com/file/d/0BxOPagp1jPHWYmg3Y3BfLVhMcmc/view)
@@ -50,9 +51,7 @@
 MARA ships with a script that assists in downloading and installing the dependencies for each of the tools and components it ships with. Simply run the **setup.sh** script with sudo privileges and it will install them. To watch the MARA install guide video, please click on this [link](https://www.youtube.com/watch?v=Nb7gVTWg0QA)
 
 ###Updating MARA
-* cd MARA_Framework
-* git pull https://github.com/xtiankisutsa/MARA_Framework
-* ./setup.sh
+In order to make updating MARA easier, it now ships with an update script that once executed, will pull the most recent version from github and replace the files the ones stored locally. The script will not interfere with the data folder where the analysis data resides. Simple execute **./update.sh** and you are good to go. The update script will also run the new setup file that's been downloaded to ensure that the dependencies for the new tools are met. 
 
 After meeting all the requirements. If you run **./mara.sh** --help you should see the MARA help menu as shown below. 
 
