@@ -60,7 +60,7 @@ After meeting all the requirements. If you run **./mara.sh** --help you should s
 All the analysis data and file conversions are stored in the data folder i.e. **/MARA_Framework/data/file_name**. All the tools included in the Framework can be used standalone, they are all available in the tools folder i.e. **/MARA_Framework/tools**.
 
 ###APK Deobfuscation
-MARA facilitates the deobfuscation of APK files via [apk-deguard.com] (http://www.apk-deguard.com/). Its only files that are less than 16MB that can be deobfucated. This is due to the restrictions on the mentioned site. MARA ships with a stand alone deobfuscation script that could come in handy for analyzing single apks. Simple run **./deobfusctor.sh** and point it the APK you would like to deobfuscate. This feature requires an active internet connection. 
+MARA facilitates the deobfuscation of APK files via [apk-deguard.com] (http://www.apk-deguard.com/). Its only files that are less than 16MB that can be deobfucated. This is due to the restrictions on the mentioned site. MARA ships with a stand alone deobfuscation script that could come in handy for analyzing single apks. Simply run **./deobfusctor.sh** and point it the APK you would like to deobfuscate. This feature requires an active internet connection. 
 
 ###SSL Scanner
 MARA ships with a SSL scanner script that makes use of pyssltest and testssl. The domain SSL scanning component requires an active internet connection. The standalone SSL scanner can be run using the command **./ssl_scanner.sh** and follow the instructions displayed. 
