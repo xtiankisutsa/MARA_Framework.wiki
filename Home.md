@@ -76,7 +76,7 @@ The graph generation runs in the background and you can check its completion by 
 
 ###Progress monitoring
 * The analysis data dumped by MARA will be located at **data/app_name** folder. 
-* You can monitor the APK deobfuscation process by tailing **data/kcb.apk/source/deobfuscated/deobf.log**
+* You can monitor the APK deobfuscation process by tailing **data/app_name/source/deobfuscated/deobf.log**
 * You can monitor the smali CFG generation by tailing these two files i.e. **data/app_name/smali/apktool_cfg.log** and **data/app_name/smali/baksmali_cfg.log**  
 * You can monitor the domain ssl scan by tailing these two log files **data/app_name/analysis/dynamic/ssl_scan/logs/pyssltest.log** and **data/app_name/analysis/dynamic/ssl_scan/logs/testssl.log**
 
