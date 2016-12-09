@@ -101,6 +101,7 @@ These are the people who have assisted in ensuring the success of this tool's ca
 A lot of the tools integrated into MARA belong to their respective authors. We would like to thank each and every one of them for their amazing work. Developing MARA wouldn't be possible without your awesome tools :) 
 
 ##Contributors
+* Munir - [@muntopia](https://twitter.com/muntopia) - [http://munir.skilledsoft.com/]
 * Charles - [@icrackthecode](https://twitter.com/icrackthecode) - [https://github.com/icrackthecode]
 * Ruby - [@doobie](https://twitter.com/___doobie___)
 
