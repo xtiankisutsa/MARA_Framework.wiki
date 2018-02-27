@@ -10,7 +10,7 @@
 * Decompiling APK to Java source code via [jadx](https://github.com/skylot/jadx) 
 
 ### APK Deobfuscation
-* APK deobfuscation via [apk-deguard.com] (http://www.apk-deguard.com/)
+* APK deobfuscation via [apk-deguard.com](http://www.apk-deguard.com/)
 
 ### APK Analysis
 * Parsing smali files for analysis via [smalisca](https://github.com/dorneanu/smalisca) 
