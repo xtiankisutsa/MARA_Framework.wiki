@@ -104,7 +104,7 @@ A lot of the tools integrated into MARA belong to their respective authors. We w
 ## Contributors
 * Munir - [@muntopia](https://twitter.com/muntopia) - [http://munir.skilledsoft.com/]
 * Charles - [@icrackthecode](https://twitter.com/icrackthecode) - [https://github.com/icrackthecode]
-* Ruby - [@r_doobie_](https://twitter.com/r_doobie_)
+* Ruby - [@PurpleR0b0t](https://twitter.com/PurpleR0b0t)
 
 ## Disclaimer
 MARA Framework is intended to be used for ethical hacking and educational purposes. Ensure consent is provided to allow reverse engineering of the various mobile applications as well as the scanning and interaction with the identified domains/IP addresses. 
